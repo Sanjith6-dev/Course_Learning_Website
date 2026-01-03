@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Webwave Navbar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!--3.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container-fluid">
+
+            <!-- Logo Image -->
+            <a class="navbar-brand" href="#">
+                <img src="Images/logo4.png" alt="Webwave Logo" class="logo-img">
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Content -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <!-- Search with Icon -->
+                <form class="d-flex ms-lg-3 me-lg-auto">
+                    <div class="input-group search-input">
+                        <span class="input-group-text bg-white border-end-0 rounded-start-pill">
+                            <i class="bi bi-search text-muted"></i>
+                        </span>
+                        <input type="search" class="form-control border-start-0 rounded-end-pill"
+                            placeholder="Search courses">
+                    </div>
+                </form>
+
+                <!-- Menu Items -->
+                <ul class="navbar-nav mx-lg-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#" style="color: #0064A7;">Live Learning</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="plans_pricing.html">Plans & Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- Auth Buttons -->
+                <div class="d-flex gap-2">
+                    <a href="login.html" class="btn btn-login rounded-pill px-4">Log In</a>
+                    <a href="signup.html" class="btn btn-signup rounded-pill px-4 me-5">Sign Up</a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!--3.2 TRENDING SKILLS-->
+    <section class="trending-skills">
+
+        <div class="container py-5">
+
+            <p class="fw-semibold">Live online classes <span class="text-success">Book your seat now</span></p>
+
+            <div class="section-title5">Trending skills</div>
+
+            <div class="row g-4">
+
+                <!-- CARD 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <a href="data_analytics_description.html">
+                    <div class="course-card5">
+
+                        <div class="vector-wrapper">
+                            <svg viewBox="0 0 200 100" class="half-circle">
+                                <path d="M0,100 A100,100 0 0,1 200,100" fill="#0B63A5" />
+                            </svg>
+                            <img src="Images/skills-1.png" class="instructor-img">
+                        </div>
+
+                        <div class="course-title5">Python 45 Days Programme</div>
+                        <div class="course-subtitle5">Dr. A.V Prabhu</div>
+                        <div class="course-info5">45 days live class</div>
+                        <div class="course-info5">Just ₹3000 only</div>
+                        <div class="course-info5">Provide material</div>
+                        <div class="seats5">Limited seats are available</div>
+                        <button class="btn btn-book5">Book Now</button>
+
+                    </div>
+                    </a>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="course-card5">
+
+                        <div class="vector-wrapper">
+                            <svg viewBox="0 0 200 100" class="half-circle">
+                                <path d="M0,100 A100,100 0 0,1 200,100" fill="#0B63A5" />
+                            </svg>
+                            <img src="Images/skills-2.png" class="instructor-img">
+                        </div>
+
+                        <div class="course-title5">Data Analytics</div>
+                        <div class="course-subtitle5">Dr. S.V Anu</div>
+                        <div class="course-info5">90 days live class</div>
+                        <div class="course-info5">Just ₹6000 only</div>
+                        <div class="course-info5">Provide material</div>
+                        <div class="seats5">5 seats are available</div>
+                        <button class="btn btn-book5">Book Now</button>
+
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="course-card5">
+
+                        <div class="vector-wrapper">
+                            <svg viewBox="0 0 200 100" class="half-circle">
+                                <path d="M0,100 A100,100 0 0,1 200,100" fill="#0B63A5" />
+                            </svg>
+                            <img src="Images/skills-3.png" class="instructor-img">
+                        </div>
+
+                        <div class="course-title5">Data Science</div>
+                        <div class="course-subtitle5">Dr. S.V Anu</div>
+                        <div class="course-info5">90 days live class</div>
+                        <div class="course-info5">Just ₹6000 only</div>
+                        <div class="course-info5">Provide material</div>
+                        <div class="seats5">5 seats are available</div>
+                        <button class="btn btn-book5">Book Now</button>
+
+                    </div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="course-card5">
+
+                        <div class="vector-wrapper">
+                            <svg viewBox="0 0 200 100" class="half-circle">
+                                <path d="M0,100 A100,100 0 0,1 200,100" fill="#0B63A5" />
+                            </svg>
+                            <img src="Images/skills-4.png" class="instructor-img">
+                        </div>
+
+                        <div class="course-title5">AI 100 Days Programme</div>
+                        <div class="course-subtitle5">Dr. A.V Prabhu</div>
+                        <div class="course-info5">100 days live class</div>
+                        <div class="course-info5">Just ₹20000 only</div>
+                        <div class="course-info5">Provide material & video</div>
+                        <div class="seats5">3 seats are available</div>
+                        <button class="btn btn-book5">Book Now</button>
+
+                    </div>
+                </div>
+
+
+                <!-- CARD 5 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="course-card5">
+
+                        <div class="vector-wrapper">
+                            <svg viewBox="0 0 200 100" class="half-circle">
+                                <path d="M0,100 A100,100 0 0,1 200,100" fill="#0B63A5" />
+                            </svg>
+                            <img src="Images/skills-5.png" class="instructor-img">
+                        </div>
+
+                        <div class="course-title5">Machine Learning</div>
+                        <div class="course-subtitle5">Dr. B. Arun</div>
+                        <div class="course-info5">60 days live class</div>
+                        <div class="course-info5">Just ₹ 5000 only</div>
+                        <div class="course-info5">Provide material</div>
+                        <div class="seats5">Limited seats are available</div>
+                        <button class="btn btn-book5">Book Now</button>
+
+                    </div>
+                </div>
+
+                <!-- CARD 6 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="course-card5">
+
+                        <div class="vector-wrapper">
+                            <svg viewBox="0 0 200 100" class="half-circle">
+                                <path d="M0,100 A100,100 0 0,1 200,100" fill="#0B63A5" />
+                            </svg>
+                            <img src="Images/skills-6.png" class="instructor-img">
+                        </div>
+
+                        <div class="course-title5">Marketing</div>
+                        <div class="course-subtitle5">Dr. S. Subbu</div>
+                        <div class="course-info5">90 days live class</div>
+                        <div class="course-info5">Just ₹ 10000 only</div>
+                        <div class="course-info5">Provide material</div>
+                        <div class="seats5">10 seats are available</div>
+                        <button class="btn btn-book5">Book Now</button>
+
+                    </div>
+                </div>
+
+                <!-- CARD 7 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="course-card5">
+
+                        <div class="vector-wrapper">
+                            <svg viewBox="0 0 200 100" class="half-circle">
+                                <path d="M0,100 A100,100 0 0,1 200,100" fill="#0B63A5" />
+                            </svg>
+                            <img src="Images/skills-7.png" class="instructor-img">
+                        </div>
+
+                        <div class="course-title5">Business Intelligence analyst</div>
+                        <div class="course-subtitle5">Dr. S. Subbu</div>
+                        <div class="course-info5">120 days live class</div>
+                        <div class="course-info5">Just ₹ 15000 only</div>
+                        <div class="course-info5">Provide material and video</div>
+                        <div class="seats5">6 seats are available</div>
+                        <button class="btn btn-book5">Book Now</button>
+
+                    </div>
+                </div>
+
+                <!-- CARD 8 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="course-card5">
+
+                        <div class="vector-wrapper">
+                            <svg viewBox="0 0 200 100" class="half-circle">
+                                <path d="M0,100 A100,100 0 0,1 200,100" fill="#0B63A5" />
+                            </svg>
+                            <img src="Images/skills-8.png" class="instructor-img">
+                        </div>
+
+                        <div class="course-title5">Information Technology</div>
+                        <div class="course-subtitle5">Dr. A. Aria</div>
+                        <div class="course-info5">100 days live class</div>
+                        <div class="course-info5">Just ₹ 20000 only</div>
+                        <div class="course-info5">Provide material and video</div>
+                        <div class="seats5">Provide material and video</div>
+                        <button class="btn btn-book5">Book Now</button>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--3.3 TRAINING CERTIFICATE-->
+    <section class="training-certificate">
+
+        <div class="container py-5">
+
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="section-title6">Professional Certificate Training</h2>
+                <a href="#" class="text-white fw-semibold text-decoration-none">View More</a>
+            </div>
+
+            <!-- Cards -->
+            <div class="row g-4">
+
+                <!-- Business -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card course-card6 shadow h-100">
+                        <div class="card-body d-flex flex-column">
+                            <img src="Images/training-1.jpg" alt="Business" class="mb-3">
+
+                            <h5 class="fw-bold">Business</h5>
+
+                            <p>
+                                Developing and selling online courses, lesson plans, and other
+                                educational materials. Creating interactive and gamified learning
+                                experiences.
+                            </p>
+
+                            <p class="fw-bold">Starts on 20th July</p>
+
+                            <!-- Button aligned -->
+                            <div class="text-center mt-auto">
+                                <a href="#" class="btn btn-book6">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Computer Science -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card course-card6 shadow h-100">
+                        <div class="card-body d-flex flex-column">
+                            <img src="Images/training-2.jpg" alt="Computer Science" class="mb-3">
+
+                            <h5 class="fw-bold">Computer Science</h5>
+
+                            <p>
+                                Learning to code using various languages (e.g., block-based,
+                                Python, JavaScript) is a core component.
+                            </p>
+
+                            <p class="fw-bold">Starts on 21st July</p>
+
+                            <div class="text-center mt-auto">
+                                <a href="#" class="btn btn-book6">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Science -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card course-card6 shadow h-100">
+                        <div class="card-body d-flex flex-column">
+                            <img src="Images/training-3.png" alt="Data Science" class="mb-3">
+
+                            <h5 class="fw-bold">Data Science</h5>
+
+                            <p>
+                                Data science helps create customized learning paths by analyzing
+                                student performance, learning styles, and preferences.
+                            </p>
+
+                            <p class="fw-bold">Starts on 28th July</p>
+
+                            <div class="text-center mt-auto">
+                                <a href="#" class="btn btn-book6">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Information Technology -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card course-card6 shadow h-100">
+                        <div class="card-body d-flex flex-column">
+                            <img src="Images/training-4.jpg" alt="Information Technology" class="mb-3">
+
+                            <h5 class="fw-bold">Information Technology</h5>
+
+                            <p>
+                                IT education covers computer hardware, software, programming,
+                                databases, and networking concepts.
+                            </p>
+
+                            <p class="fw-bold">Starts on 5th August</p>
+
+                            <div class="text-center mt-auto">
+                                <a href="#" class="btn btn-book6">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--3.4 WEBWAVE-->
+    <section class="webwave">
+        <div class="container my-5">
+
+            <!-- HERO SECTION -->
+            <div class="hero-box text-center mb-5">
+                <h2 class="mb-4">What brings you to webwave today?</h2>
+
+                <div class="d-flex flex-wrap justify-content-center gap-3">
+                    <button class="btn btn-light">Start my career</button>
+                    <button class="btn btn-light">Change my career</button>
+                    <button class="btn btn-light">Grow in my current role</button>
+                    <button class="btn btn-light">Explore topics outside of work</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 3.5 FOOTER-->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- About -->
+                <div class="col-lg-2 col-md-4 col-sm-6">
+                    <h5>About</h5>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Investors</a></li>
+                    </ul>
+                </div>
+
+                <!-- In-Demand Careers -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <h5>In-Demand careers</h5>
+                    <ul>
+                        <li>Data Scientist</li>
+                        <li>Full Stack Web Developer</li>
+                        <li>Cloud Engineer</li>
+                        <li>Project Manager</li>
+                        <li>Game Developer</li>
+                        <li>See all Career Accelerators</li>
+                    </ul>
+                </div>
+
+                <!-- Subjects -->
+                <div class="col-lg-2 col-md-4 col-sm-6">
+                    <h5>Subjects</h5>
+                    <ul>
+                        <li>AI</li>
+                        <li>Cloud computing</li>
+                        <li>Code foundations</li>
+                        <li>Computer science</li>
+                        <li>Cybersecurity</li>
+                        <li>Data analytics</li>
+                        <li>Data science</li>
+                        <li>Data visualization</li>
+                        <li>Developer tools</li>
+                        <li>DevOps</li>
+                        <li>Game development</li>
+                        <li>IT</li>
+                        <li>Machine learning</li>
+                        <li>Math</li>
+                        <li>Mobile development</li>
+                        <li>Web design</li>
+                        <li>Web development</li>
+                    </ul>
+                </div>
+
+                <!-- Discover -->
+                <div class="col-lg-2 col-md-6 col-sm-6">
+                    <h5>Discover Webwave</h5>
+                    <ul>
+                        <li>Get the app</li>
+                        <li>Teach on webwave</li>
+                        <li>Plans and Pricing</li>
+                        <li>Affiliate</li>
+                        <li>Help and Support</li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h5>Legal & Accessibility</h5>
+                    <ul>
+                        <li>Accessibility statement</li>
+                        <li>Privacy policy</li>
+                        <li>Sitemap</li>
+                        <li>Terms</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

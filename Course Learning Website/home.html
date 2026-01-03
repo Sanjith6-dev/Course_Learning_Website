@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Webwave Navbar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!--1.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container-fluid">
+
+            <!-- Logo Image -->
+            <a class="navbar-brand" href="#">
+                <img src="Images/logo4.png" alt="Webwave Logo" class="logo-img">
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Content -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <!-- Search with Icon -->
+                <form class="d-flex ms-lg-3 me-lg-auto">
+                    <div class="input-group search-input">
+                        <span class="input-group-text bg-white border-end-0 rounded-start-pill">
+                            <i class="bi bi-search text-muted"></i>
+                        </span>
+                        <input type="search" class="form-control border-start-0 rounded-end-pill"
+                            placeholder="Search courses">
+                    </div>
+                </form>
+
+                <!-- Menu Items -->
+                <ul class="navbar-nav mx-lg-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#" style="color: #0064A7;">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="live_training.html">Live Learning</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="plans_pricing.html">Plans & Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- Auth Buttons -->
+                <div class="d-flex gap-2">
+                    <a href="login.html" class="btn btn-login rounded-pill px-4">Log In</a>
+                    <a href="signup.html" class="btn btn-signup rounded-pill px-4 me-5">Sign Up</a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!--1.2 HERO SECTION-->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Left Content -->
+                <div class="col-lg-8">
+                    <h1>Achieve your career goals<br>with Webwave</h1>
+
+                    <p>
+                        Subscribe to build job-ready skills from world-class institutions.<br>
+                        ₹4,975/month, cancel anytime
+                    </p>
+
+                    <button class="cta-btn">
+                        Start 7 day free trail
+                    </button>
+                </div>
+
+                <!-- Right Image -->
+                <div class="col-lg-4 mt-5 mt-lg-0 text-center">
+                    <div class="image-wrapper4">
+                        <img src="Images/Ellipse 1.png" class="vector-bg" alt="vector">
+                        <img src="Images/bg-image.png" class="person-img" alt="person">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--1.3 ANIMATION CARD-->
+    <section class=" animation-card py-5">
+        <h3 class="fw-bold ms-5">Ready to reimagine your career?</h3>
+        <p class="text-muted ms-5">Get the skills and real-world experience employers want</p>
+
+        <div class="slider-wrapper mt-4 mb-4">
+            <div class="slider-track">
+
+                <!-- ===== ORIGINAL SET ===== -->
+                <div class="course-cards">
+                    <div class="course-img">
+                        <img src="Images/Card-1.png">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="fw-bold">Full Stack Developer</h6>
+                        <div class="badge-box">
+                            <span><i class="fa fa-star text-warning"></i> 4.7</span>
+                            <span>468K rating</span>
+                            <span>30.5 hours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-cards">
+                    <div class="course-img">
+                        <img src="Images/card-2.png">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="fw-bold">Digital Marketer</h6>
+                        <div class="badge-box">
+                            <span><i class="fa fa-star text-warning"></i> 4.7</span>
+                            <span>468K rating</span>
+                            <span>30.5 hours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-cards">
+                    <div class="course-img">
+                        <img src="Images/card-1.png">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="fw-bold">Data Scientist</h6>
+                        <div class="badge-box">
+                            <span><i class="fa fa-star text-warning"></i> 4.7</span>
+                            <span>468K rating</span>
+                            <span>30.5 hours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-cards">
+                    <div class="course-img">
+                        <img src="Images/card-3.png">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="fw-bold">Chat GPT Developer</h6>
+                        <div class="badge-box">
+                            <span><i class="fa fa-star text-warning"></i> 4.7</span>
+                            <span>468K rating</span>
+                            <span>30.5 hours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== DUPLICATE SET (FOR LOOP) ===== -->
+
+                <div class="course-cards">
+                    <div class="course-img">
+                        <img src="Images/Card-1.png">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="fw-bold">Full Stack Developer</h6>
+                        <div class="badge-box">
+                            <span><i class="fa fa-star text-warning"></i> 4.7</span>
+                            <span>468K rating</span>
+                            <span>30.5 hours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-cards">
+                    <div class="course-img">
+                        <img src="Images/card-2.png">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="fw-bold">Digital Marketer</h6>
+                        <div class="badge-box">
+                            <span><i class="fa fa-star text-warning"></i> 4.7</span>
+                            <span>468K rating</span>
+                            <span>30.5 hours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-cards">
+                    <div class="course-img">
+                        <img src="Images/Card-1.png">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="fw-bold">Data Scientist</h6>
+                        <div class="badge-box">
+                            <span><i class="fa fa-star text-warning"></i> 4.7</span>
+                            <span>468K rating</span>
+                            <span>30.5 hours</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-cards">
+                    <div class="course-img">
+                        <img src="Images/card-3.png">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="fw-bold">Chat GPT Developer</h6>
+                        <div class="badge-box">
+                            <span><i class="fa fa-star text-warning"></i> 4.7</span>
+                            <span>468K rating</span>
+                            <span>30.5 hours</span>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!--1.4 Learners Viewing-->
+    <section class="learners-viewing">
+        <div class="container-fluid my-4">
+            <h2 class="fw-bold text-center">Learners are viewing</h2>
+        </div>
+
+        <section class="section-bg">
+            <div class="container-fluid">
+                <div class="scroll-row">
+
+                    <!-- Card 1 -->
+                    <div class="course-card">
+                        <img src="Images/course-1.jpg">
+                        <div class="p-3">
+                            <h6 class="cardheader fw-bold">100 days of code: The complete python bro bootcamp</h6>
+                            <p class="mb-1 text-muted">Dr. Anjel, Developer and lead instructor</p>
+
+                            ⭐⭐⭐⭐⭐ <strong>4.7</strong> <small>(378,181)</small>
+
+                            <div class="mt-2">
+                                <strong>₹539</strong>
+                                <span class="price-old ms-2">₹3,219</span>
+                            </div>
+
+                            <span class="badge badge-seller text-white mt-2 px-3 py-2 rounded-pill d-inline-block">
+                                Best seller
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="course-card">
+                        <img src="Images/course-2.png" alt="">
+                        <div class="p-3">
+                            <h6 class="cardheader fw-bold">Complete Full stack web development bootcamp</h6>
+                            <p class="mb-1 text-muted">Dr. Anjel, Developer and lead instructor</p>
+
+                            ⭐⭐⭐⭐⭐ <strong>4.7</strong> <small>(378,181)</small>
+
+                            <div class="mt-2">
+                                <strong>₹519</strong>
+                                <span class="price-old ms-2">₹3,109</span>
+                            </div>
+
+                            <span class="badge badge-seller text-white mt-2 px-3 py-2 rounded-pill d-inline-block">
+                                Best seller
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="course-card">
+                        <img src="Images/course-3.jpg" alt="">
+                        <div class="p-3">
+                            <h6 class="cardheader fw-bold">60 Days data analytics - Full courses bootcamp</h6>
+                            <p class="mb-1 text-muted">Dr. Anjel, Developer and lead instructor</p>
+
+                            ⭐⭐⭐⭐⭐ <strong>4.7</strong> <small>(378,181)</small>
+
+                            <div class="mt-2">
+                                <strong>₹450</strong>
+                                <span class="price-old ms-2">₹2,120</span>
+                            </div>
+
+                            <span class="badge badge-seller text-white mt-2 px-3 py-2 rounded-pill d-inline-block">
+                                Best seller
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="course-card">
+                        <img src="Images/course-4.jpg" alt="">
+                        <div class="p-3">
+                            <h6 class="cardheader fw-bold">Business Intelligence - Full ideas for develope own business
+                            </h6>
+                            <p class="mb-1 text-muted">Dr. Anjel, Developer and lead instructor</p>
+
+                            ⭐⭐⭐⭐⭐ <strong>4.7</strong> <small>(378,181)</small>
+
+                            <div class="mt-2">
+                                <strong>₹2000</strong>
+                                <span class="price-old ms-2">₹4,500</span>
+                            </div>
+
+                            <span class="badge badge-seller text-white mt-2 px-3 py-2 rounded-pill d-inline-block">
+                                Best seller
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="course-card">
+                        <img src="Images/course-5.jpg" alt="">
+                        <div class="p-3">
+                            <h6 class="cardheader fw-bold">AI Technology - Full cover section 100 Days bootcamp </h6>
+                            <p class="mb-1 text-muted">Dr. Anjel, Developer and lead instructor</p>
+
+                            ⭐⭐⭐⭐⭐ <strong>4.7</strong> <small>(378,181)</small>
+
+                            <div class="mt-2">
+                                <strong>₹919</strong>
+                                <span class="price-old ms-2">₹4,109</span>
+                            </div>
+
+                            <span class="badge badge-seller text-white mt-2 px-3 py-2 rounded-pill d-inline-block">
+                                Best seller
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="course-card">
+                        <img src="Images/course-6.png" alt="">
+                        <div class="p-3">
+                            <h6 class="cardheader fw-bold">Full back of Java and Python Course, 90days Bootcamp</h6>
+                            <p class="mb-1 text-muted">Dr. Anjel, Developer and lead instructor</p>
+
+                            ⭐⭐⭐⭐⭐ <strong>4.7</strong> <small>(378,181)</small>
+
+                            <div class="mt-2">
+                                <strong>₹2000</strong>
+                                <span class="price-old ms-2">₹4,500</span>
+                            </div>
+
+                            <span class="badge badge-seller text-white mt-2 px-3 py-2 rounded-pill d-inline-block">
+                                Best seller
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!--1.5 SEARCH PROGRAM -->
+    <section class="search-program">
+
+        <div class="container py-5">
+
+            <!-- Heading -->
+            <h2 class="text-center fw-bold mb-4">
+                Search 10,000+ learning programs
+            </h2>
+
+            <!-- Search Bar -->
+            <div class="row justify-content-center mb-4">
+                <div class="col-lg-8">
+                    <div class="position-relative">
+                        <i class="bi bi-search position-absolute top-50 start-0 translate-middle-y ms-4"></i>
+                        <input type="text" class="form-control search-box2 ps-5" placeholder="e.g machine learning">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Popular Pills -->
+            <div class="d-flex justify-content-center flex-wrap gap-3 mb-5">
+                <span class="pills2 fw-semibold">Popular</span>
+                <span class="pill2">Artificial Intelligence</span>
+                <span class="pill2">Business</span>
+                <span class="pill2">Data science</span>
+                <span class="pill2">Health</span>
+            </div>
+
+            <!-- Info Card -->
+            <div class="info-card2">
+                <div class="row align-items-center">
+
+                    <!-- Text -->
+                    <div class="col-md-7">
+                        <p class="info-text2">
+                            <strong>77%</strong> of learners report career benefits, like landing a new job,
+                            earning a promotion, gaining applicable skills, and more.
+                        </p>
+                    </div>
+
+                    <!-- Image Area -->
+                    <div class="col-md-5 position-relative text-end mt-4 mt-md-0">
+
+                        <!-- Green Arc -->
+                        <img src="Images/Ellipse 4.png" class="arc-img2" alt="Green Arc">
+
+                        <!-- Person Image -->
+                        <img src="Images/girl-1.png" class="person-img2 img-fluid" alt="Person">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--1.6 TEAM PLAN-->
+    <section class="team-plan">
+        <div class="container py-5">
+            <h2 class="text-center fw-bold mb-5">Plans for you or your team</h2>
+
+            <div class="row g-5">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6 col-12 d-flex">
+                    <div class="pricing-card3 d-flex flex-column h-100 w-100 text-center">
+                        <p>Single learning program Learn a single topic or skill and earn a credential</p>
+
+                        <p class="price3 mt-3">₹4,299 – ₹6,399 <small>/month</small></p>
+                        <p>Visit an individual course or Specialization page to purchase.</p>
+
+                        <div class="divider3"></div>
+
+                        <div class="feature3 mt-3">
+                            <span>✓</span>
+                            <p>Access all courses within the learning program</p>
+                        </div>
+
+                        <div class="divider3"></div>
+
+                        <div class="feature3 mt-3">
+                            <span>✓</span>
+                            <p>Earn a certificate upon completion</p>
+                        </div>
+
+                        <div class="divider3"></div>
+
+                        <div class="mt-auto"></div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6 col-12 d-flex">
+                    <div class="pricing-card3 d-flex flex-column h-100 w-100 text-center">
+                        <p>Coursera Plus Monthly Complete multiple courses and earn credentials in the short term</p>
+
+                        <p class="price mt-3">₹6,259 <small>/month</small></p>
+
+                        <button class="btn btn-green3 my-3">Start 7-day Free Trial</button>
+                        <p>Cancel anytime</p>
+
+                        <div class="divider3"></div>
+
+                        <div class="feature3 mt-3">
+                            <span>✓</span>
+                            <p>Access 10,000+ courses and Specializations from 170+ leading companies and universities
+                            </p>
+                        </div>
+
+                        <div class="divider3"></div>
+
+                        <div class="feature3 mt-3">
+                            <span>✓</span>
+                            <p>Learn job-relevant skills and tools with 1,000+ applied projects and hands-on labs from
+                                industry experts</p>
+                        </div>
+
+                        <div class="divider3"></div>
+
+                        <div class="feature3 mt-3">
+                            <span>✓</span>
+                            <p>Choose from more than 15 Professional Certificate programs from industry leaders like
+                                Google, Facebook, and more</p>
+                        </div>
+
+                        <div class="divider3"></div>
+
+                        <div class="mt-auto"></div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6 col-12 d-flex">
+                    <div class="pricing-card3 d-flex flex-column h-100 w-100">
+                        <p>Coursera Plus Annual Combine flexibility and savings with long-term learning goals</p>
+
+                        <p class="price3 mt-3">₹36,599 <small>/year</small></p>
+
+                        <button class="btn btn-green3 my-3">Try Annual</button>
+                        <p class="text-center">14-day money-back guarantee</p>
+
+                        <div class="divider3"></div>
+
+                        <p class="mb-0">Everything included in the monthly plan,plus:</p>
+
+                        <div class="feature3 mt-3">
+                            <span>✓</span>
+                            <p>Save when you pay up front for the year</p>
+                        </div>
+
+                        <div class="divider3"></div>
+
+                        <div class="feature3 mt-3">
+                            <span>✓</span>
+                            <p>Enjoy maximum flexibility to achieve work/life balance and learn at your own pace</p>
+                        </div>
+
+                        <div class="divider3"></div>
+
+                        <div class="mt-auto"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--1.7 TESTIMONIAL-->
+    <section class="testimonial mb-5">
+        <div class="container py-5">
+            <h2 class="section-title">
+                See what others are achieving through learning
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="avatar">DS</div>
+                            <h5 class="mb-0 fw-bold">Diksha</h5>
+                        </div>
+                        <p class="card-text">
+                            Because of this course I was able to clear my two interviews...
+                            Thanks for making such wonderful content.
+                        </p>
+                        <a href="#" class="card-link mt-auto">View this java course ›</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="avatar">S</div>
+                            <h5 class="mb-0 fw-bold">Sneka</h5>
+                        </div>
+                        <p class="card-text">
+                            I would highly recommend this Web Development Bootcamp to anyone
+                            interested in pursuing a career in web development or looking
+                            to enhance their skills.
+                        </p>
+                        <a href="#" class="card-link mt-auto">View this web development ›</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="avatar">AK</div>
+                            <h5 class="mb-0 fw-bold">Arunkumar</h5>
+                        </div>
+                        <p class="card-text">
+                            Today, I am a software developer, and I credit a significant part
+                            of my success to the solid foundation laid by this course.
+                        </p>
+                        <a href="#" class="card-link mt-auto">View this Java course ›</a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="avatar">S</div>
+                            <h5 class="mb-0 fw-bold">Suriya</h5>
+                        </div>
+                        <p class="card-text">
+                            This has helped me so much in my career. I joined as a frontend
+                            engineer and eventually transitioned to full stack engineer.
+                        </p>
+                        <a href="#" class="card-link mt-auto">View this full stack development ›</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 1.8 FOOTER-->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- About -->
+                <div class="col-lg-2 col-md-4 col-sm-6">
+                    <h5>About</h5>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Investors</a></li>
+                    </ul>
+                </div>
+
+                <!-- In-Demand Careers -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <h5>In-Demand careers</h5>
+                    <ul>
+                        <li>Data Scientist</li>
+                        <li>Full Stack Web Developer</li>
+                        <li>Cloud Engineer</li>
+                        <li>Project Manager</li>
+                        <li>Game Developer</li>
+                        <li>See all Career Accelerators</li>
+                    </ul>
+                </div>
+
+                <!-- Subjects -->
+                <div class="col-lg-2 col-md-4 col-sm-6">
+                    <h5>Subjects</h5>
+                    <ul>
+                        <li>AI</li>
+                        <li>Cloud computing</li>
+                        <li>Code foundations</li>
+                        <li>Computer science</li>
+                        <li>Cybersecurity</li>
+                        <li>Data analytics</li>
+                        <li>Data science</li>
+                        <li>Data visualization</li>
+                        <li>Developer tools</li>
+                        <li>DevOps</li>
+                        <li>Game development</li>
+                        <li>IT</li>
+                        <li>Machine learning</li>
+                        <li>Math</li>
+                        <li>Mobile development</li>
+                        <li>Web design</li>
+                        <li>Web development</li>
+                    </ul>
+                </div>
+
+                <!-- Discover -->
+                <div class="col-lg-2 col-md-6 col-sm-6">
+                    <h5>Discover Webwave</h5>
+                    <ul>
+                        <li>Get the app</li>
+                        <li>Teach on webwave</li>
+                        <li>Plans and Pricing</li>
+                        <li>Affiliate</li>
+                        <li>Help and Support</li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h5>Legal & Accessibility</h5>
+                    <ul>
+                        <li>Accessibility statement</li>
+                        <li>Privacy policy</li>
+                        <li>Sitemap</li>
+                        <li>Terms</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

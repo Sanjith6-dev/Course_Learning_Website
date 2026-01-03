@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Webwave Navbar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #0b6aa9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        .success-wrapper {
+            text-align: center;
+            padding: 40px 20px;
+            max-width: 480px;
+            width: 100%;
+        }
+
+        .success-icon {
+            width: 80px;
+            height: 80px;
+            background: #38d26a;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 25px auto;
+            position: relative;
+        }
+
+        .success-icon::before {
+            content: "✔";
+            font-size: 36px;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .success-icon span {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: #38d26a;
+            border-radius: 50%;
+        }
+
+        .success-icon span:nth-child(1) {
+            top: -10px;
+            left: 20px;
+        }
+
+        .success-icon span:nth-child(2) {
+            top: -10px;
+            right: 20px;
+        }
+
+        .success-icon span:nth-child(3) {
+            bottom: -10px;
+            left: 20px;
+        }
+
+        .success-icon span:nth-child(4) {
+            bottom: -10px;
+            right: 20px;
+        }
+
+        .btn-back {
+            background: #fff;
+            color: #000;
+            border-radius: 30px;
+            padding: 12px 40px;
+            border: none;
+            font-size: 18px;
+        }
+
+        .btn-back:hover {
+            background: #222;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    
+
+    <!--9.1 SUCESSFULL-->
+    <section>
+        <div class="success-wrapper">
+            <h3 class="fw-bold mb-3">Thank you for choosing us</h3>
+
+            <div class="success-icon">
+                <span></span><span></span><span></span><span></span>
+            </div>
+
+            <p class="mb-2">Congrats! Start your new learning with us</p>
+            <p class="mb-2">
+                Material and meeting link will be send to<br>
+                your personal email
+            </p>
+
+            <p class="fw-bold mb-4">Your class will be start at Jul 28th, 2025</p>
+
+            <a href="home.html"><button class="btn btn-back">Back</button></a>
+        </div>
+    </section>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

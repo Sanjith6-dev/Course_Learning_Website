@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Webwave Navbar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!--4.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container-fluid">
+
+            <!-- Logo Image -->
+            <a class="navbar-brand" href="#">
+                <img src="Images/logo4.png" alt="Webwave Logo" class="logo-img">
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Content -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <!-- Search with Icon -->
+                <form class="d-flex ms-lg-3 me-lg-auto">
+                    <div class="input-group search-input">
+                        <span class="input-group-text bg-white border-end-0 rounded-start-pill">
+                            <i class="bi bi-search text-muted"></i>
+                        </span>
+                        <input type="search" class="form-control border-start-0 rounded-end-pill"
+                            placeholder="Search courses">
+                    </div>
+                </form>
+
+                <!-- Menu Items -->
+                <ul class="navbar-nav mx-lg-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="live_training.html">Live Learning</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#" style="color:#0064A7">Plans & Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- Auth Buttons -->
+                <div class="d-flex gap-2">
+                    <a href="login.html" class="btn btn-login rounded-pill px-4">Log In</a>
+                    <a href="signup.html" class="btn btn-signup rounded-pill px-4 me-5">Sign Up</a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!--4.2 CHOOSE PLAN-->
+    <section class="choose-plan">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Choose a plan for success</h2>
+                <p class="text-muted">
+                    Don't want to buy courses one by one? Pick a plan to achieve outcomes faster.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Personal Plan -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="plan-card">
+                        <div class="plan-header">
+                            <h4>Personal Plan</h4>
+                            <p class="mb-0">For you</p>
+                            <p class="mt-2"><i class="bi bi-person"></i> Individuals</p>
+                        </div>
+                        <div class="plan-body">
+                            <p><strong>Starting at ₹500 per month</strong><br>
+                                Billed monthly or annually. Cancel anytime.
+                            </p>
+
+                            <button class="btn btn-green w-100 mb-4">Start Subscription</button>
+
+                            <ul class="list-unstyled check-list">
+                                <li><i class="bi bi-check-circle-fill"></i>Access to 26,000+ courses</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Certification prep</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Goal-focused recommendations</li>
+                                <li><i class="bi bi-check-circle-fill"></i>AI-powered coding exercises</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Plan -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="plan-card">
+                        <div class="plan-header">
+                            <h4>Team Plan</h4>
+                            <p class="mb-0">For your team</p>
+                            <p class="mt-2"><i class="bi bi-people"></i> 2 to 20 People</p>
+                        </div>
+                        <div class="plan-body">
+                            <p><strong>₹2,000 per month per user</strong><br>
+                                Billed annually. Cancel anytime.
+                            </p>
+
+                            <button class="btn btn-green w-100 mb-4">Start Subscription</button>
+
+                            <ul class="list-unstyled check-list">
+                                <li><i class="bi bi-check-circle-fill"></i>Access to 13,000+ courses</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Certification prep</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Goal-focused recommendations</li>
+                                <li><i class="bi bi-check-circle-fill"></i>AI-powered coding exercises</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Analytics & adoption reports</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="col-lg-4 col-md-12">
+                    <div class="plan-card">
+                        <div class="plan-header">
+                            <h4>Enterprise Plan</h4>
+                            <p class="mb-0">For your organization</p>
+                            <p class="mt-2"><i class="bi bi-building"></i> 20+ People</p>
+                        </div>
+                        <div class="plan-body">
+                            <p><strong>Contact sales for pricing</strong></p>
+
+                            <button class="btn btn-green w-100 mb-4">Request a Demo</button>
+
+                            <ul class="list-unstyled check-list">
+                                <li><i class="bi bi-check-circle-fill"></i>Access to 30,000+ courses</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Certification prep</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Goal-focused recommendations</li>
+                                <li><i class="bi bi-check-circle-fill"></i>AI-powered coding exercises</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Advanced analytics and insights</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Dedicated customer success team</li>
+                                <li><i class="bi bi-check-circle-fill"></i>International course collection featuring 15
+                                    languages</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Customizable content</li>
+                                <li><i class="bi bi-check-circle-fill"></i>Hands-on tech training with add-on</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--4.3 BRANDS-->
+    <section class="brands">
+        <div class="container my-5">
+            <div class="trusted-section">
+
+                <h4 class="trusted-title">
+                    Trusted by over 16,000 companies and millions of learners around the world
+                </h4>
+
+                <div class="row g-4 justify-content-center">
+                    <!-- Logo 1 -->
+                    <div class="col-6 col-md-3">
+                        <div class="logo-box">
+                            <img src="Images/brand-1.png" alt="Samsung">
+                        </div>
+                    </div>
+
+                    <!-- Logo 2 -->
+                    <div class="col-6 col-md-3">
+                        <div class="logo-box">
+                            <img src="Images/brand-2.png" alt="Cisco">
+                        </div>
+                    </div>
+
+                    <!-- Logo 3 -->
+                    <div class="col-6 col-md-3">
+                        <div class="logo-box">
+                            <img src="Images/brand-3.png" alt="Ericsson">
+                        </div>
+                    </div>
+
+                    <!-- Logo 4 -->
+                    <div class="col-6 col-md-3">
+                        <div class="logo-box">
+                            <img src="Images/brand-4.png" alt="P&G">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--4.4 TESTIMONIAL-->
+    <section class="testimonial mb-5">
+        <div class="container py-5">
+            <h2 class="section-title">
+                See what others are achieving through learning
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="avatar">DS</div>
+                            <h5 class="mb-0 fw-bold">Diksha</h5>
+                        </div>
+                        <p class="card-text">
+                            Because of this course I was able to clear my two interviews...
+                            Thanks for making such wonderful content.
+                        </p>
+                        <a href="#" class="card-link mt-auto">View this java course ›</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="avatar">S</div>
+                            <h5 class="mb-0 fw-bold">Sneka</h5>
+                        </div>
+                        <p class="card-text">
+                            I would highly recommend this Web Development Bootcamp to anyone
+                            interested in pursuing a career in web development or looking
+                            to enhance their skills.
+                        </p>
+                        <a href="#" class="card-link mt-auto">View this web development ›</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="avatar">AK</div>
+                            <h5 class="mb-0 fw-bold">Arunkumar</h5>
+                        </div>
+                        <p class="card-text">
+                            Today, I am a software developer, and I credit a significant part
+                            of my success to the solid foundation laid by this course.
+                        </p>
+                        <a href="#" class="card-link mt-auto">View this Java course ›</a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="avatar">S</div>
+                            <h5 class="mb-0 fw-bold">Suriya</h5>
+                        </div>
+                        <p class="card-text">
+                            This has helped me so much in my career. I joined as a frontend
+                            engineer and eventually transitioned to full stack engineer.
+                        </p>
+                        <a href="#" class="card-link mt-auto">View this full stack development ›</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--4.5 FAQ-->
+    <section class="faq">
+        <div class="container py-5">
+            <h2 class="text-center faq-title">Frequently asked question</h2>
+
+            <div class="faq-card">
+                <h5 class="faq-question">How are courses selected for the plans?</h5>
+                <p class="faq-answer">
+                    Each course included in our plans is curated from the 250,000+ courses in our overall catalog.
+                    Our content experts use insights from 80 million Udemy learners to identify top-rated,
+                    relevant courses on the most sought-after professional topics as well as a selection of
+                    personal development topics.
+                </p>
+            </div>
+
+            <div class="faq-card">
+                <h5 class="faq-question">How is personal plan is different from buying a course?</h5>
+                <p class="faq-answer">
+                    With Personal Plan, your learning opportunities are endless. You’ll gain monthly access
+                    to our top-rated courses, coding exercises, and practice tests in a variety of professional
+                    and personal development categories. You can learn one skill or multiple skills at once.
+                    Alternatively, if you buy courses one at a time, you'll get lifetime access to those courses only.
+                </p>
+            </div>
+
+            <div class="faq-card">
+                <h5 class="faq-question">What languages does enterprise plan have content for?</h5>
+                <p class="faq-answer">
+                    Enterprise Plan includes our international collection of original-language content in 16 languages,
+                    including English, Spanish, Portuguese, French, Italian, German, Indonesian, Japanese, Korean,
+                    Polish, Russian, Turkish, Arabic, Hindi, Vietnamese, and simplified and traditional Chinese.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4.6 FOOTER-->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- About -->
+                <div class="col-lg-2 col-md-4 col-sm-6">
+                    <h5>About</h5>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Investors</a></li>
+                    </ul>
+                </div>
+
+                <!-- In-Demand Careers -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <h5>In-Demand careers</h5>
+                    <ul>
+                        <li>Data Scientist</li>
+                        <li>Full Stack Web Developer</li>
+                        <li>Cloud Engineer</li>
+                        <li>Project Manager</li>
+                        <li>Game Developer</li>
+                        <li>See all Career Accelerators</li>
+                    </ul>
+                </div>
+
+                <!-- Subjects -->
+                <div class="col-lg-2 col-md-4 col-sm-6">
+                    <h5>Subjects</h5>
+                    <ul>
+                        <li>AI</li>
+                        <li>Cloud computing</li>
+                        <li>Code foundations</li>
+                        <li>Computer science</li>
+                        <li>Cybersecurity</li>
+                        <li>Data analytics</li>
+                        <li>Data science</li>
+                        <li>Data visualization</li>
+                        <li>Developer tools</li>
+                        <li>DevOps</li>
+                        <li>Game development</li>
+                        <li>IT</li>
+                        <li>Machine learning</li>
+                        <li>Math</li>
+                        <li>Mobile development</li>
+                        <li>Web design</li>
+                        <li>Web development</li>
+                    </ul>
+                </div>
+
+                <!-- Discover -->
+                <div class="col-lg-2 col-md-6 col-sm-6">
+                    <h5>Discover Webwave</h5>
+                    <ul>
+                        <li>Get the app</li>
+                        <li>Teach on webwave</li>
+                        <li>Plans and Pricing</li>
+                        <li>Affiliate</li>
+                        <li>Help and Support</li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h5>Legal & Accessibility</h5>
+                    <ul>
+                        <li>Accessibility statement</li>
+                        <li>Privacy policy</li>
+                        <li>Sitemap</li>
+                        <li>Terms</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

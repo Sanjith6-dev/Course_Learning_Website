@@ -1,0 +1,1185 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inika:wght@400;700&family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Itim&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Montserrat;
+    background-color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+.logo-img {
+    height: 80px;
+    width: auto;
+}
+
+.search-input {
+    width: 280px;
+}
+
+.nav-item {
+    margin-right: 20px;
+}
+
+.navlink {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+}
+
+@media (max-width: 991px) {
+    .search-input {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+.btn-login,
+.btn-signup {
+    background: #167C41;
+    color: #fff;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+}
+
+.btn-login:hover,
+.btn-signup:hover {
+    background: #167C41;
+    color: #fff;
+}
+
+/* 1.2 HERO SECTION */
+.hero {
+    background: #3a9ad9;
+    min-height: 60vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    color: #fff;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+}
+
+.hero p {
+    color: #fff;
+    margin-top: 20px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+}
+
+.cta-btn {
+    background: #167C41;
+    color: #fff;
+    padding: 14px 38px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 30px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+}
+
+/* Right Image Wrapper */
+.image-wrapper4 {
+    position: relative;
+    display: inline-block;
+}
+
+.vector-bg {
+    position: absolute;
+    width: 430px;
+    z-index: 1;
+}
+
+.person-img {
+    position: relative;
+    z-index: 2;
+    max-width: 430px;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .hero {
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .vector-bg {
+        width: 320px;
+        right: -30px;
+    }
+
+    .person-img {
+        max-width: 260px;
+    }
+}
+
+@media (max-width: 576px) {
+    .vector-bg {
+        display: none;
+    }
+}
+
+/* 1.3 ANIMATION CARD */
+/* ===== SLIDER ===== */
+.slider-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+.slider-track {
+    display: flex;
+    width: max-content;
+    animation: infiniteScroll 30s linear infinite;
+}
+
+.slider-wrapper:hover .slider-track {
+    animation-play-state: paused;
+}
+
+/* ===== CARD ===== */
+.course-cards {
+    width: 300px;
+    margin-right: 24px;
+    border-radius: 25px;
+    background: #fff;
+    border: 1px solid #000;
+    flex-shrink: 0;
+    padding: 6px;
+}
+
+.course-img {
+    background: #3498DB;
+    border-radius: 18px;
+    text-align: center;
+    height: 150px;
+}
+
+.course-img img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 16px;
+}
+
+.badge-box span {
+    font-size: 12px;
+    border: 1px solid #ddd;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-right: 6px;
+    white-space: nowrap;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes infiniteScroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .course-card {
+        width: 240px;
+    }
+}
+
+@media (max-width: 480px) {
+    .course-card {
+        width: 210px;
+    }
+}
+
+/* 1.4 Learners Viewing */
+.section-bg {
+    background: #0066a6;
+    padding: 50px 0;
+}
+
+.scroll-row {
+    display: flex;
+    gap: 50px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 10px;
+}
+
+.scroll-row::-webkit-scrollbar {
+    height: 6px;
+}
+
+
+.course-card {
+    min-width: 380px;
+    max-width: 400px;
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    scroll-snap-align: start;
+}
+
+.course-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.cardheader {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+}
+
+.badge-seller {
+    background: #1e7e34;
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 14px;
+}
+
+/* 1.5 SEARCH PROGRAM */
+/* Search */
+.search-box2 {
+    border-radius: 50px;
+    padding: 18px 24px;
+    font-size: 18px;
+}
+
+/* Pills */
+.pill2 {
+    background: #1e7f43;
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.pills2 {
+    background: #fff;
+    color: #000;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Info Card */
+.info-card2 {
+    border: 1px solid #ddd;
+    border-radius: 22px;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+    min-height: 420px;
+}
+
+.info-text2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Arc Image */
+.arc-img2 {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 90%;
+    max-width: none;
+    z-index: 1;
+}
+
+/* Person */
+.person-img2 {
+    position: relative;
+    z-index: 2;
+    max-height: 340px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-text2 {
+        font-size: 16px;
+    }
+
+    .arc-img2 {
+        height: 70%;
+        right: -20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .arc-img2 {
+        height: 60%;
+        right: -40px;
+    }
+
+    .info-card2 {
+        padding: 25px;
+    }
+}
+
+/* 1.6 TEAM PLAN*/
+.pricing-card3 {
+    background: #0064A7;
+    color: #fff;
+    padding: 30px;
+}
+
+.pricing-card3 h5 {
+    font-weight: 700;
+}
+
+.price3 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.divider3 {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.feature3 {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.feature3 span {
+    font-size: 20px;
+    color: #cce7ff;
+}
+
+.btn-green3 {
+    background: #1f7a3f;
+    color: #fff;
+    border-radius: 50px;
+    padding: 10px 22px;
+    border: none;
+}
+
+.btn-green3:hover {
+    background: #166534;
+}
+
+/*1.7 TESTIMONIALS */
+.testimonial {
+    background-color: #2ECC71;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #000;
+}
+
+.card {
+    border-radius: 12px;
+    height: 100%;
+}
+
+.avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #2ECC71;
+    color: #fff;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-right: 12px;
+}
+
+.card-text {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.card-link {
+    font-weight: 500;
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+/* 1.8 FOOTER */
+.footer {
+    background-color: #167C41;
+    color: #fff;
+    padding: 40px 0;
+}
+
+.footer h5 {
+    margin-bottom: 10px;
+    font-family: Montserrat;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 18px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.footer ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* 2.2 */
+.role-card {
+    border: 2px solid #000;
+    border-radius: 25px;
+    padding: 20px;
+    height: 100%;
+}
+
+.image-wrapper {
+    position: relative;
+    height: 200px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.shape {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    max-width: 220px;
+    z-index: 1;
+}
+
+.person {
+    position: relative;
+    height: 180px;
+    z-index: 2;
+}
+
+.salary {
+    font-weight: 600;
+}
+
+.credentials a {
+    display: block;
+    font-size: 14px;
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+.credentials a:hover {
+    text-decoration: underline;
+}
+
+.filter-btn {
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 14px;
+}
+
+.show-btn {
+    background: #167C41;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 14px;
+    color: #fff;
+}
+
+/* 2.3 WEBWAVE */
+.btn-light {
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 6px;
+}
+
+/* HERO SECTION */
+.hero-box {
+    background: #36d26f;
+    border-radius: 20px;
+    padding: 40px 20px;
+}
+
+.hero-box h2 {
+    font-weight: 600;
+}
+
+.hero-box .btn {
+    border-radius: 8px;
+    font-size: 14px;
+    padding: 8px 14px;
+}
+
+/* 2.4 CAREER RESOURCES */
+/* FILTER BUTTONS */
+.filter-btn {
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 14px;
+}
+
+/* CARDS */
+.career-card {
+    background: #187a3a;
+    color: #fff;
+    border-radius: 18px;
+    padding: 24px;
+    height: 100%;
+}
+
+.career-card h5 {
+    font-weight: 600;
+}
+
+.career-card p {
+    font-size: 14px;
+    opacity: 0.95;
+}
+
+.card-date {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.shows-btn {
+    background: #0064A7;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 14px;
+    color: #fff;
+}
+
+/* 3.2 TRENDING SKILLS */
+.section-title5 {
+    background-color: #157a3b;
+    color: #fff;
+    padding: 20px;
+    border-radius: 40px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.course-card5 {
+    border-radius: 20px;
+    border: 1px solid #000;
+    padding: 25px 20px 30px;
+    background: #fff;
+    text-align: center;
+    height: 100%;
+}
+
+/* VECTOR + IMAGE */
+.vector-wrapper {
+    position: relative;
+    width: 200px;
+    margin: 0 auto 40px;
+}
+
+.half-circle {
+    width: 100%;
+    height: auto;
+}
+
+.instructor-img {
+    position: absolute;
+    bottom: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.course-title5 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.course-subtitle5 {
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.course-info5 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.seats5 {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.btn-book5 {
+    background-color: #157a3b;
+    color: #fff;
+    border-radius: 30px;
+    padding: 10px 25px;
+    font-weight: 500;
+}
+
+.btn-book5:hover {
+    background-color: #0f5c2b;
+    color: #fff;
+}
+
+/* 3.3 TRAINING CERTIFICATE */
+.training-certificate {
+    background-color: #0b67a3;
+}
+
+.section-title6 {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.course-card6 {
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+}
+
+.course-card6 img {
+    border-radius: 15px;
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.btn-book6 {
+    background-color: #1e7f43;
+    color: #ffffff;
+    border-radius: 30px;
+    padding: 10px 28px;
+    font-weight: 600;
+}
+
+.btn-book6:hover {
+    background-color: #166534;
+    color: #ffffff;
+}
+
+/* 4.2 CHOOSE PLAN */
+.plan-card {
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #000;
+    height: 100%;
+}
+
+.plan-header {
+    background: #0b63a8;
+    color: #fff;
+    padding: 30px;
+}
+
+.plan-header h4 {
+    font-weight: 700;
+}
+
+.plan-body {
+    padding: 30px;
+}
+
+.btn-green {
+    background: #177c3e;
+    color: #fff;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.btn-green:hover {
+    background: #146735;
+    color: #fff;
+}
+
+.check-list li {
+    margin-bottom: 12px;
+}
+
+.check-list i {
+    color: #198754;
+    margin-right: 10px;
+}
+
+/* 4.3 BRANDS */
+.trusted-section {
+    background-color: #167C41;
+    border-radius: 24px;
+    padding: 3rem 1rem;
+}
+
+.trusted-title {
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.logo-box {
+    background: #D9D9D9;
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.logo-box img {
+    max-height: 50px;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+/* 4.5 FAQ */
+.faq-title {
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.faq-card {
+    background-color: #f2f2f2;
+    border-radius: 16px;
+    padding: 1.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.faq-question {
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.faq-answer {
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 5.2 ABOUT SECTION */
+/* Hero Section */
+.about-section {
+    background-color: #1a7f3c;
+    min-height: 420px;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-text {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 600;
+    max-width: 520px;
+}
+
+/* Image + Polygon */
+.image-wrappers {
+    position: relative;
+    max-width: 320px;
+    margin-left: auto;
+}
+
+.polygon-bg {
+    position: absolute;
+    top: -30px;
+    right: -40px;
+    width: 450px;
+    height: 450px;
+    z-index: 1;
+}
+
+.person-img {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    border-radius: 6px;
+    top: 50px;
+}
+
+/* CTA Banner */
+.cta-banner {
+    background: #000;
+    color: #fff;
+    padding: 25px 20px;
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: 500;
+    max-width: 700px;
+    margin: -60px auto 0;
+    position: relative;
+    z-index: 5;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .about-text {
+        font-size: 1.7rem;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .image-wrappers {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 575px) {
+    .about-text {
+        font-size: 1.4rem;
+    }
+
+    .cta-banner {
+        font-size: 1.1rem;
+        margin-top: -40px;
+    }
+}
+
+/* 5.3 POTENTIAL SKILLS */
+.section-blue {
+    background-color: #0064A7;
+    padding: 60px 0;
+}
+
+.main-img {
+    height: 350px;
+    object-fit: cover;
+}
+
+.video-wrapper {
+    position: relative;
+}
+
+.video-wrapper img.main-img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+/* Center Play Icon */
+.play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70px;
+    cursor: pointer;
+}
+
+/* Arrow Icons */
+.slider-arrows {
+    margin-top: 15px;
+}
+
+.slider-arrows img {
+    width: 32px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+@media (max-width: 767px) {
+    .section-blue {
+        text-align: center;
+    }
+
+    .slider-arrows {
+        justify-content: center;
+    }
+}
+
+/* 5.4 IMPACT */
+.impact-section {
+    background-color: #167C41;
+    color: #fff;
+    padding: 60px 20px;
+    border-radius: 6px;
+}
+
+.impact-title {
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.impact-stat h2 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.impact-stat p {
+    margin: 0;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+/* 5.5 STORY */
+.story-section2 {
+    background-color: #2ECC71;
+    padding: 60px 0;
+}
+
+.story-section2 h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.story-section2 p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.image-wrapper2 {
+    position: relative;
+}
+
+.image-wrapper2 img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.certified-badge2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 140px;
+    height: 140px;
+    background-color: #0b5fa5;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 18px;
+    z-index: 2;
+}
+
+@media (max-width: 768px) {
+    .certified-badge2 {
+        width: 110px;
+        height: 110px;
+        font-size: 16px;
+    }
+}
+
+/* 6.2 CONTACT US */
+.contact-card {
+    border: 1px solid #999;
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+.contact-card a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.office-img {
+    width: 100%;
+    height: 280px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.office-title {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.origins-text {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* 7.2 DATA ANALYTICS */
+.blue-box {
+    background: #0568a6;
+    color: #fff;
+    padding: 60px 50px;
+    height: 100%;
+    clip-path: polygon(0 0, 94% 0, 100% 50%, 94% 100%, 0 100%);
+}
+
+.blue-box h2 {
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.blue-box p {
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* RIGHT IMAGE SECTION */
+.image-section {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* GREEN VECTOR IMAGE */
+.green-vector {
+    position: absolute;
+    bottom: 0px;
+    right: 80px;
+    width: 340px;
+    z-index: 1;
+}
+
+/* PERSON IMAGE */
+.person-img3 {
+    position: relative;
+    z-index: 2;
+    max-height: 400px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+    .blue-box {
+        clip-path: none;
+        padding: 40px 25px;
+    }
+
+    .green-vector {
+        width: 260px;
+        right: 50%;
+        transform: translateX(50%);
+    }
+}
+
+@media (max-width: 576px) {
+    .person-img3 {
+        max-height: 320px;
+    }
+
+    .green-vector {
+        width: 220px;
+    }
+}
+
+/* 7.3 RECOMMENDED CREDENTIAL */
+.course-wrapper {
+            background: #fff;
+            border-radius: 25px;
+            padding: 30px;
+            border: 1px solid #ddd;
+        }
+
+        .meta-logo {
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .enroll-btn {
+            background: #1f7a3f;
+            color: #fff;
+            border-radius: 30px;
+            padding: 10px 30px;
+            font-weight: 600;
+        }
+
+        .course-card0 img {
+            width: 100%;
+            border-radius: 12px;
+            height: 140px;
+            object-fit: cover;
+        }
+
+        .course-title0 {
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .course-sub0 {
+            color: #777;
+            font-size: 14px;
+        }
+
+        .rating {
+            color: #f4b400;
+            font-weight: 600;
+        }
+
+        .dropdown5 {
+            background-color: blue;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 12px;
+            color: white;
+        }
+
+        @media (max-width: 991px) {
+            .course-wrapper {
+                padding: 20px;
+            }
+        }

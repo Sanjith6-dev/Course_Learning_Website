@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Webwave Navbar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .payment-icons img {
+      height: 32px;
+      margin-right: 16px;
+    }
+
+    .btn-back {
+      background: #6c6c6c;
+      color: #fff;
+      border-radius: 25px;
+      padding: 10px 30px;
+    }
+
+    .btn-pay-main {
+      background: #167a3e;
+      color: #fff;
+      border-radius: 30px;
+      padding: 12px 40px;
+    }
+
+    .summary-card {
+      border: 1.5px solid #000;
+      border-radius: 24px;
+      padding: 30px;
+    }
+
+    .pay-btn {
+      background: #167a3e;
+      color: #fff;
+      border-radius: 30px;
+      padding: 10px 40px;
+    }
+
+    hr {
+      opacity: 1;
+    }
+    </style>
+
+</head>
+
+<body>
+
+    <!--8.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container-fluid">
+
+            <!-- Logo Image -->
+            <a class="navbar-brand" href="#">
+                <img src="Images/logo4.png" alt="Webwave Logo" class="logo-img">
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Content -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <!-- Search with Icon -->
+                <form class="d-flex ms-lg-3 me-lg-auto">
+                    <div class="input-group search-input">
+                        <span class="input-group-text bg-white border-end-0 rounded-start-pill">
+                            <i class="bi bi-search text-muted"></i>
+                        </span>
+                        <input type="search" class="form-control border-start-0 rounded-end-pill"
+                            placeholder="Search courses">
+                    </div>
+                </form>
+
+                <!-- Menu Items -->
+                <ul class="navbar-nav mx-lg-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="live_training.html">Live Learning</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="plans_pricing.html">Plans &
+                            Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- Auth Buttons -->
+                <div class="d-flex gap-2">
+                    <a href="login.html" class="btn btn-login rounded-pill px-4">Log In</a>
+                    <a href="signup.html" class="btn btn-signup rounded-pill px-4 me-5">Sign Up</a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!--8.2 CHECKOUT-->
+    <section>
+
+        <div class="container py-5">
+            <div class="row g-5 align-items-start">
+
+                <!-- LEFT SECTION -->
+                <div class="col-lg-7 col-md-12">
+                    <h2 class="fw-bold">Checkout</h2>
+                    <p class="text-muted">All fields are required</p>
+
+                    <!-- Payment Icons -->
+                    <div class="payment-icons d-flex align-items-center my-4 flex-wrap">
+                        <img src="Images/checkout-1.png" alt="PayPal">
+                        <img src="Images/checkout-2.png" alt="Net Banking">
+                        <img src="Images/checkout-3.png" alt="Visa">
+                        <img src="Images/checkout-4.jpg" alt="UPI">
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="d-flex gap-3 flex-wrap mt-5">
+                        <button class="btn btn-back">Back</button>
+                        <a href="sucessfulpage.html"><button class="btn btn-pay-main">Make payment</button></a>
+                    </div>
+                </div>
+
+                <!-- RIGHT SUMMARY CARD -->
+                <div class="col-lg-5 col-md-12">
+                    <div class="summary-card">
+                        <h5 class="fw-bold mb-3">
+                            IBM Data Analyst Professional<br>
+                            Certificate<br>
+                            by IBM
+                        </h5>
+
+                        <a href="#" class="text-primary text-decoration-none">Remove from Cart</a>
+
+                        <hr class="my-4">
+
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <p class="mb-1">3 Months of Access:</p>
+                                <strong>₹8,418</strong>
+                            </div>
+                            <div class="text-end">
+                                <p class="mb-1">Total:</p>
+                                <strong>₹8,418</strong>
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <div class="text-center">
+                            <a href="sucessfulpage.html"><button class="btn pay-btn">Pay</button></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 8.5 FOOTER-->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- About -->
+                <div class="col-lg-2 col-md-4 col-sm-6">
+                    <h5>About</h5>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Investors</a></li>
+                    </ul>
+                </div>
+
+                <!-- In-Demand Careers -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <h5>In-Demand careers</h5>
+                    <ul>
+                        <li>Data Scientist</li>
+                        <li>Full Stack Web Developer</li>
+                        <li>Cloud Engineer</li>
+                        <li>Project Manager</li>
+                        <li>Game Developer</li>
+                        <li>See all Career Accelerators</li>
+                    </ul>
+                </div>
+
+                <!-- Subjects -->
+                <div class="col-lg-2 col-md-4 col-sm-6">
+                    <h5>Subjects</h5>
+                    <ul>
+                        <li>AI</li>
+                        <li>Cloud computing</li>
+                        <li>Code foundations</li>
+                        <li>Computer science</li>
+                        <li>Cybersecurity</li>
+                        <li>Data analytics</li>
+                        <li>Data science</li>
+                        <li>Data visualization</li>
+                        <li>Developer tools</li>
+                        <li>DevOps</li>
+                        <li>Game development</li>
+                        <li>IT</li>
+                        <li>Machine learning</li>
+                        <li>Math</li>
+                        <li>Mobile development</li>
+                        <li>Web design</li>
+                        <li>Web development</li>
+                    </ul>
+                </div>
+
+                <!-- Discover -->
+                <div class="col-lg-2 col-md-6 col-sm-6">
+                    <h5>Discover Webwave</h5>
+                    <ul>
+                        <li>Get the app</li>
+                        <li>Teach on webwave</li>
+                        <li>Plans and Pricing</li>
+                        <li>Affiliate</li>
+                        <li>Help and Support</li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h5>Legal & Accessibility</h5>
+                    <ul>
+                        <li>Accessibility statement</li>
+                        <li>Privacy policy</li>
+                        <li>Sitemap</li>
+                        <li>Terms</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
